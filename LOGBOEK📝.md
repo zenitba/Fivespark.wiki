@@ -1,17 +1,59 @@
 # W1 MAANDAG 5 JUNI 2023✅
 
-vandaag is de begin van een nieuwe sprint.
+Vandaag is de begin van een nieuwe sprint.
 In de sprint Proof of Concept ga je een opdrachtgever helpen met een data-driven online concept. In deze mini-meesterproef laat je zien wat jij kan bereiken in 3 weken. Pas daarbij alle opgedane kennis en vaardigheden toe die je in semester 1 én semester 2 heb opgedaan.
 
 Deze sprint begonnen we eerst met het doorspitten van komende weken wat we konden verwachten. Vervolgens kregen we een workshop over het inventariseren van de DLC. Dit deden we in een Miro omgeving en benoemden we zoveel mogelijk principes en conventies die we al onder de knie hadden. Dit gaf voor mij weer een goed beeld van alle convensies die ik kan gebruiken per fase.
 
 <img width="753" alt="Schermafbeelding 2023-06-18 om 16 31 34" src="https://github.com/zenitba/connecting-people-realtime-web-app/assets/112856019/c4ba9283-dc11-4fde-8179-34ad09e69c2d">
+In de middag ben ik naar de opdrachtgever gegaan hadden we een vergadering wat de opdracht inhield en wat er verwacht woord daarna heb ik een debriefing gemaakt.
 
 # W1 WOENSDAG 7 JUNI 2023✅
+
+Vandaag hebben we burn-point en planning poker besproken en hoe je dit kan toepassen in je werk.
+Ik heb in de projectboard de DLC stappen als taken gezet en daarvan uit ben begon ik te werken. De rest van de middag heb ik mijn bezig gehouden aan de analyseren fase en ontwerpen.
+
+
 # W1 VRIJDAG 9 JUNI 2023✅
+CSS-DAY
+
 # W2 MAANDAG 12 JUNI 2023✅
+
+Vandaag hadden we een workshop over creative working. We kregen de opdracht om eerst collages te maken en daaruit diverse schetsen te maken.
 # W2 WOENSDAG 14 JUNI 2023✅
+Vandaag hadden we een workshop over de zero state en hoe je dit kan toepassen in je werk.
+Visuele hiërarchie kan je op verschillende manieren toepassen:
+* Grootte
+* Kleur/ contrast
+* Witruime
+* Positie op het scherm
+
+Visuele hiërarchie is belangrijk in webdesign. Het vertelt mensen waar ze moeten kijken en welke dingen op het scherm het belangrijkst zijn. 
+
+De opdracht voor de workshop was verschillende schetsen maken van een zero state daarna had ik de verschillende schetsen aan mijn medestudenten laten zien en gevraag; Wat denk je dat je kan doen op deze website? en hun feedback verwerkt in de volgende schetsen.
+
+
 # W2 VRIJDAG 16 JUNI 2023✅
+
+Vrijdag hadden we een code design&review samen met Nanzeen, Arexan, Roellie, Marwa, Youssra en Daphne?(2de jaar student) gingen we onze website presenteren en de code besproken. 
+Na elke presentatie gaven we elkaar [feedback](https://github.com/zenitba/Fivespark/issues). 
+
+Na de code design&review hebben we met Daphne de gedragindicators besproken en bij welke indicator wat voor bewijslast erbij hoor.
+ 
 # W3 MAANDAG 19 JUNI 2023✅
+
+Vandaag kregen we nog een college over refactoring, het opschonen van de code, comments schrijven, testen en eventueel nog nieuwe features toevoegen.
+voorbeelden over hoe je code can refactoren zijn:
+
+* **Jouw HTML is semantisch, netjes ingesprongen, heeft voldoende ademruimte, is gevalideerd en toegankelijk.**
+* **Jouw CSS volgt de structuur van de HTML, is logisch gegroepeerd en voorzien van comment blocks.**
+* **Jouw JS is consistent opgemaakt en volgt waar mogelijk de standaard volgorde i) variabelen, ii) code logica en iii) functies.** 
+
+
+<img width="1191" alt="Schermafbeelding 2023-06-19 om 14 38 12" src="https://github.com/zenitba/Fivespark/assets/112856019/9d0a865c-f6a7-4f38-bf52-97129597b066">
+
+Om 14:30 hadden we een kleine vergadering met de opdrachtgever om vragen te beantwoorden die wij hadden.
+
 # W3 WOENSDAG 21 JUNI 2023✅
-# W3 VRIJDAG 22 JUNI 2023✅
+# W3 DONDERDAG 22 JUNI 2023✅
+# W3 VRIJDAG 23 JUNI 2023✅
