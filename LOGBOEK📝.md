@@ -30,7 +30,7 @@ Visuele hiërarchie kan je op verschillende manieren toepassen:
 
 Visuele hiërarchie is belangrijk in webdesign. Het vertelt mensen waar ze moeten kijken en welke dingen op het scherm het belangrijkst zijn. 
 
-De opdracht voor de workshop was verschillende schetsen maken van een zero state daarna had ik de verschillende schetsen aan mijn medestudenten laten zien en gevraag; Wat denk je dat je kan doen op deze website? en hun feedback verwerkt in de volgende schetsen.
+De opdracht voor de workshop was verschillende schetsen maken van een zero state daarna had ik de verschillende schetsen aan mijn medestudenten laten zien en gevraag; Wat denk je dat je kan doen op deze website? en hun feedback heb ik verwerkt in de volgende schetsen.
 
 
 # W2 VRIJDAG 16 JUNI 2023✅
