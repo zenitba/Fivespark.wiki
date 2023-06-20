@@ -16,7 +16,6 @@ Ik heb de API van Fivespark bestudeerd en bekijken wat ik nodig heb voor de proj
 De API bevat veel data en was best moeilijk om te zoeken precies nodig had uiteindelijk heb ik gevonden wat ik zocht.
 Voor de project heb ik de Items Activities Service Contracts nodig dat zijn de verschillende contracten dat ze bieden per pijler en de Items Activities Translations die bevat de beschrijving van de activiteiten die de contracten biedt.
 
-[ItemsActivitiesTranslations](https://api.fivespark.com/docs/?access_token=-tfhE-ZUueSF8jxhSMgpTNr2k2yum-8f#/ItemsActivitiesTranslations)
 
 ## Project Board🔗
 In de [Project board](https://github.com/users/zenitba/projects/3) heb ik voor elke DLC stappen de taken beschreven.
