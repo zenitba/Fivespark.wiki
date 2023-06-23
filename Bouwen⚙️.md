@@ -26,7 +26,17 @@ In de .env staat wat de API nodig heeft om data te kunnen fetchen.
 
 ## API
 Ik had wat moeite met de API Siem had mij daarin geholpen.
+Ik heb de code geschreven waarmee je informatie over servicecontracten en bijbehorende activiteiten ophaalt van externe API's en deze op de hoofdpagina weergeeft.
 
+Wanneer een gebruiker de hoofdpagina bezoekt, worden de volgende stappen uitgevoerd:
+
+maakt een verzoek aan de API om informatie over servicecontracten op te halen en slaat deze informatie op in de variabele serviceContracts.
+Vervolgens filter je de serviceContracts om alleen de relevante contracten te selecteren en sla je ze op in de variabele selectedContracts.
+Daarna haal je gegevens op over activiteiten die aan de servicecontracten zijn gekoppeld en sla je deze op in verschillende variabelen: contract_basic, contract_complete en contract_premium.
+Je maakt ook een API-aanroep om vertalingen van de activiteiten op te halen en slaat deze op in de variabele activityTranslations.
+Om te controleren of de vertalingen correct zijn opgehaald, log je de activityTranslations naar de console.
+Uiteindelijk render je de hoofdpagina en geef je de opgeslagen informatie door aan de "index" weergave (view) van je applicatie.
+Op deze manier worden de servicecontracten, activiteiten en vertalingen dynamisch geladen en getoond aan de gebruiker wanneer ze de hoofdpagina bezoeken.
 
 ## PE
 Ik heb PE toegepast door 3 manieren:
