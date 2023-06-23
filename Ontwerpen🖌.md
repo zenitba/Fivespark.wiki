@@ -17,7 +17,17 @@ In hun brandbook staan punten zoals de positionering van het logo, grafische ele
 
 ## Schetsen📝
 
-## Breakdown schets📝
+**Desktop Homepage:**
+
+<img width="500" alt="Schermafbeelding 2023-06-23 om 11 41 47" src="https://github.com/zenitba/Fivespark/assets/112856019/0507e9aa-e0a7-420b-9d14-032c248b88a7">
+
+**Mobile Versie:**
+
+<img width="382" alt="Schermafbeelding 2023-06-23 om 11 42 46" src="https://github.com/zenitba/Fivespark/assets/112856019/07462f53-4a4e-4e1c-9245-302fdd1e9bf2">
+
+**Desktop Service contracten:**
+
+<img width="976" alt="Schermafbeelding 2023-06-23 om 11 43 34" src="https://github.com/zenitba/Fivespark/assets/112856019/52a9fc42-785a-4405-9dd9-5138ef543be5">
 
 ## Figma Schets📝
 
