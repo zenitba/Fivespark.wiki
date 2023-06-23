@@ -125,8 +125,24 @@ Bovendien heb ik rekening gehouden met kleurencontrasten door de kleuren te test
 Na de CSS-DAYS heb ik inspiratie opgedaan om te experimenteren met CSS-animaties. Ik gaf mezelf een uitdaging om kleine interacties te creëren zoals:
 
 **Sticky Nav:**
-         
+```css
+#header {
+	position: fixed;
+	z-index: 1000;
+	left: 0;
+	top: 0;
+	width: 100vw;
+	height: auto;
+}
+#header .header {
+	min-height: 1vh;
+	background-color: rgba(31, 30, 30, 0.63);
+  transition: 0.3s ease background-color;
+}
+```
+
 **Hidden:**
+
 >bron: https://www.youtube.com/watch?v=T33NN_pPeNI
 
 ```css
