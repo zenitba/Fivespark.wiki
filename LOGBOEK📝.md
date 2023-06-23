@@ -64,9 +64,13 @@ Vandaag ging ik mijn website presenteren aan de opdrachtgever. Kees was heel bli
 hij gaf mij nog kleine feedback:
 
 • 5 spark, hebben misschien bedrijven last van. Check het na bij opdrachtgever of dit weergegeven zou mogen.
+
 • Goeie call-to-action
+
 • Opzet met blokken ziet er goed uit, mooie animaties
+
 • Prijzenbollen, past het in het designguide?
+
 • Activiteiten uit de HUB een beetje rommelig, misschien wat meer ruimte er tussen? Om meer rust te geven.
 
 Na de presentatie heeft hij ons bedankt voor ons werk en hij gaf ons hoodies en mokken als cadeaus.
