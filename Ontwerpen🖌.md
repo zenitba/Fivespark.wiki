@@ -31,4 +31,6 @@ In hun brandbook staan punten zoals de positionering van het logo, grafische ele
 
 ## Figma Schets📝
 
-## Activity Diagram📝
+<img width="201" alt="Schermafbeelding 2023-06-23 om 11 58 59" src="https://github.com/zenitba/Fivespark/assets/112856019/28e5d14e-8ddc-4814-9a7e-8c810460793d">
+
+<img width="553" alt="Schermafbeelding 2023-06-23 om 12 03 56" src="https://github.com/zenitba/Fivespark/assets/112856019/d7d2b901-e783-4aaf-ba98-2b64b7449b85">
