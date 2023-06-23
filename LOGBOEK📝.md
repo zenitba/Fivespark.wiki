@@ -55,5 +55,24 @@ voorbeelden over hoe je code can refactoren zijn:
 Om 14:30 hadden we een kleine vergadering met de opdrachtgever om vragen te beantwoorden die wij hadden.
 
 # W3 WOENSDAG 21 JUNI 2023✅
+
+vandaag heb ik de laatste puntjes op de i gezet en mij webiste live gezet op cyclic maar cyclic gaf mij error en uiteindelijk heb ik hem opgelost.
+
 # W3 DONDERDAG 22 JUNI 2023✅
+
+Vandaag ging ik mijn website presenteren aan de opdrachtgever. Kees was heel blijk verast door ons hij had niet verwacht als eerst jaars dat wij zoiets konden maken. Kees was tevreden en enthousiast over mijn website hij vindt de animatie leuk en de design strak.
+hij gaf mij nog kleine feedback:
+
+• 5 spark, hebben misschien bedrijven last van. Check het na bij opdrachtgever of dit weergegeven zou mogen.
+• Goeie call-to-action
+• Opzet met blokken ziet er goed uit, mooie animaties
+• Prijzenbollen, past het in het designguide?
+• Activiteiten uit de HUB een beetje rommelig, misschien wat meer ruimte er tussen? Om meer rust te geven.
+
+Na de presentatie heeft hij ons bedankt voor ons werk en hij gaf ons hoodies en mokken als cadeaus.
+
+<img width="500" alt="Schermafbeelding 2023-06-23 om 10 30 21" src="https://github.com/zenitba/Fivespark/assets/112856019/0764abcd-56f6-42c2-8a66-6cac43c0a2c9">
+
 # W3 VRIJDAG 23 JUNI 2023✅
+
+
