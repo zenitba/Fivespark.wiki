@@ -19,14 +19,18 @@ import * as path from "path"
 import * as dotenv from "dotenv"
 import fetch from "node-fetch";
 ```
-.ENV
+### .ENV
+
+In dit geval zit er een ACCESS_TOKEN bij, hier moet zorgvuldig mee worden omgegaan. Hiervoor heb ik dotenv gebruikt.
 In de .env staat wat de API nodig heeft om data te kunnen fetchen.
 
 ## API
-Ik had wat moeite met de API 
+Ik had wat moeite met de API Siem had mij daarin geholpen.
+
 
 ## PE
-ik heb PE toegepast door 3 manieren:
+Ik heb PE toegepast door 3 manieren:
+
 1.Ik ben begonnen met het bouwen van een solide basis door gebruik te maken van goed gestructureerde en semantische HTML. De inhoud van de webpagina's is op een logische en betekenisvolle manier gemarkeerd, waarbij de juiste HTML-elementen worden gebruikt voor de betreffende inhoud.
 
 2. Ik heb de website responsive gemaakt en mobile first begonnen en aangepast aan verschillende schermformaten en apparaten door gebruik te maken van CSS-mediaquery's. Hierdoor ziet de website er goed uit en is deze bruikbaar op zowel desktopcomputers als mobiele apparaten.
@@ -119,6 +123,60 @@ Bovendien heb ik rekening gehouden met kleurencontrasten door de kleuren te test
 ## CSS Animations
 
 Na de CSS-DAYS heb ik inspiratie opgedaan om te experimenteren met CSS-animaties. Ik gaf mezelf een uitdaging om kleine interacties te creëren zoals:
-Sticky Nav
-Hidden
-Scale
+
+**Sticky Nav:**
+         
+**Hidden:**
+>bron: https://www.youtube.com/watch?v=T33NN_pPeNI
+
+```css
+.hidden{
+  opacity:0;
+  transition: 0.5s;
+  transform: scale(0)
+}
+
+.show{
+  opacity: 1;
+  transform: translateY(-20px);
+  transform: scale(1);
+}
+.hidden .js-disable{
+  display: block;
+}
+```
+```js
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry) =>{
+    console.log(entry)
+    if (entry.isIntersecting){
+      entry.target.classList.add('show');
+    } else {
+      entry.target.classList.remove('show');
+    } 
+  });
+});
+
+const hiddenElements = document.querySelectorAll('.hidden');
+hiddenElements.forEach((el) => observer.observe(el));
+```
+**Text reveal name:**
+
+```css
+#hero h1:nth-child(1) {
+	animation-delay: 1s;
+}
+#hero h1:nth-child(2) {
+	animation-delay: 2s;
+}
+#hero h1:nth-child(3) {
+	animation: text_reveal_name 0.5s ease forwards;
+	animation-delay: 3s;
+}
+```
+**Scale:**
+
+:hover element gegevens en met scale wordt de class vergroot.
+```css
+transform: scale(1.1);
+```
