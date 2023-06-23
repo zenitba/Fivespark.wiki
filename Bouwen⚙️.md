@@ -25,19 +25,35 @@ In dit geval zit er een ACCESS_TOKEN bij, hier moet zorgvuldig mee worden omgega
 In de .env staat wat de API nodig heeft om data te kunnen fetchen.
 
 ## API
-Ik had wat moeite met de API Siem had mij daarin geholpen.
-Ik heb de code geschreven waarmee je informatie over servicecontracten en bijbehorende activiteiten ophaalt van externe API's en deze op de hoofdpagina weergeeft.
+Ik heb een landingpage gemaakt met bijbehorende informatie over de categorie en de servicecontracten die zij bieden voor hun klanten. In de servicecontracten kun je zien welke activiteiten daarbij horen en de prijzen per contract.
 
-Wanneer een gebruiker de hoofdpagina bezoekt, worden de volgende stappen uitgevoerd:
+Deze informatie voor de servicecontracten heb ik opgehaald uit de API door middel van de servicecontracten. Ik heb een verzoek gedaan aan de API om informatie over servicecontracten op te halen en deze informatie opgeslagen in de variabele 'servicecontracten'.
 
-maakt een verzoek aan de API om informatie over servicecontracten op te halen en slaat deze informatie op in de variabele serviceContracts.
-Vervolgens filter je de serviceContracts om alleen de relevante contracten te selecteren en sla je ze op in de variabele selectedContracts.
-Daarna haal je gegevens op over activiteiten die aan de servicecontracten zijn gekoppeld en sla je deze op in verschillende variabelen: contract_basic, contract_complete en contract_premium.
-Je maakt ook een API-aanroep om vertalingen van de activiteiten op te halen en slaat deze op in de variabele activityTranslations.
-Om te controleren of de vertalingen correct zijn opgehaald, log je de activityTranslations naar de console.
-Uiteindelijk render je de hoofdpagina en geef je de opgeslagen informatie door aan de "index" weergave (view) van je applicatie.
-Op deze manier worden de servicecontracten, activiteiten en vertalingen dynamisch geladen en getoond aan de gebruiker wanneer ze de hoofdpagina bezoeken.
+Vervolgens heb ik de servicecontracten gefilterd om alleen de relevante contracten te selecteren en ze opgeslagen in de variabele 'selectedContracts'. Daarna heb ik de gegevens opgehaald over de activiteiten die aan de servicecontracten zijn gekoppeld en deze opgeslagen als 'contract_basic', 'contract_complete' en 'contract_premium'.
 
+Op deze manier worden de servicecontracten en activiteiten dynamisch geladen en getoond aan de gebruiker wanneer ze de servicepagina bezoeken.
+
+
+```node
+ const serviceContracts = await dataFetch("https://api.fivespark.com/items/service_contracts")
+  const selectedContracts = serviceContracts.data.filter(contract => contract.id === 3 || contract.id === 4 || contract.id === 7)
+
+
+  const activitiesServicesContracts = await dataFetch("https://api.fivespark.com/items/activities_service_contracts")
+
+  const contract_basic = activitiesServicesContracts.data.filter(contract => contract.service_contracts_id === 3)
+  const contract_complete = activitiesServicesContracts.data.filter(contract => contract.service_contracts_id === 4)
+  const contract_premium = activitiesServicesContracts.data.filter(contract => contract.service_contracts_id === 7)
+
+
+  const activityTranslations = await dataFetch("https://api.fivespark.com/items/activities_translations")
+
+  console.log(activityTranslations)
+  
+
+  res.render("index", { selectedContracts, contract_basic, contract_premium, contract_complete, activityTranslations,})
+})
+```
 ## PE
 Ik heb PE toegepast door 3 manieren:
 
