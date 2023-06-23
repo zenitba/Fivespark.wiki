@@ -1,6 +1,34 @@
+## Node
+Als eerst ben ik begonnen met de basis zoals node installeren en de packages.
+
+Daarnaast heb ik de mappenstructuur opgezet met daarin:
+* Public folder voor assets, fonts, scripts & styles.
+
+* Views folder voor alles wat te maken heeft met pages. Denk hierbij aan een modules folder, partials folder en een index.ejs file.
+
+* .gitignore file om ervoor te zorgen dat de een aantal files en folders niet mee worden gestuurd met een commit, zoals de node_modules 
+folder.
+
+
+Daarna plaatste ik de initiële code in het bestand server.js. Dit omvat het importeren van de vereiste functies uit pakketten, het configureren van de server en het opzetten van een index-get.
+
+```node
+import express from "express"
+import bodyParser from "body-parser"
+import * as path from "path"
+import * as dotenv from "dotenv"
+import fetch from "node-fetch";
+```
+.ENV
+In de .env staat wat de API nodig heeft om data te kunnen fetchen.
+
+## API
+Ik had wat moeite met de API 
+
 ## PE
 ik heb PE toegepast door 3 manieren:
-1. Ik ben begonnen met het bouwen van een solide basis door gebruik te maken van goed gestructureerde en semantische HTML. De inhoud van de webpagina's is op een logische en betekenisvolle manier gemarkeerd, waarbij de juiste HTML-elementen worden gebruikt voor de betreffende inhoud.
+1.Ik ben begonnen met het bouwen van een solide basis door gebruik te maken van goed gestructureerde en semantische HTML. De inhoud van de webpagina's is op een logische en betekenisvolle manier gemarkeerd, waarbij de juiste HTML-elementen worden gebruikt voor de betreffende inhoud.
+
 2. Ik heb de website responsive gemaakt en mobile first begonnen en aangepast aan verschillende schermformaten en apparaten door gebruik te maken van CSS-mediaquery's. Hierdoor ziet de website er goed uit en is deze bruikbaar op zowel desktopcomputers als mobiele apparaten.
 ```css
 /* Media Query For Desktop */
@@ -88,13 +116,6 @@ Om ervoor te zorgen dat de website toegankelijk is op verschillende apparaten, h
 ```
 Bovendien heb ik rekening gehouden met kleurencontrasten door de kleuren te testen met behulp van een color contrast analyzer. Dit zorgt ervoor dat de tekst goed leesbaar is voor mensen met visuele beperkingen.
 
-
-## Node
-
-Ik ben als eerste begonnen met het installeren van de benodigde packages, en op basis daarvan heb ik een basis node-omgeving opgezet voor de API.
-
-## API
-Ik had wat moeite met de API 
 ## CSS Animations
 
 Na de CSS-DAYS heb ik inspiratie opgedaan om te experimenteren met CSS-animaties. Ik gaf mezelf een uitdaging om kleine interacties te creëren zoals:
