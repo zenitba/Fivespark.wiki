@@ -38,8 +38,12 @@ De opdracht voor de workshop was verschillende schetsen maken van een zero state
 Vrijdag hadden we een code design&review samen met Nanzeen, Arexan, Roellie, Marwa, Youssra en Daphne?(2de jaar student) gingen we onze website presenteren en de code besproken. 
 Na elke presentatie gaven we elkaar [feedback](https://github.com/zenitba/Fivespark/issues). 
 
+Na de code design review gingen we samen met Daphne de gedragindictors bespreken van semester 2 en bij welke indicator je beste bewijslast kan gebruiken.
+
 Na de code design&review hebben we met Daphne de gedragindicators besproken en bij welke indicator wat voor bewijslast erbij hoor.
- 
+
+ ![tempImageqBP9if](https://github.com/zenitba/Fivespark/assets/112856019/2c7bdac6-60d8-43c6-b20e-320db4d42114)
+
 # W3 MAANDAG 19 JUNI 2023✅
 
 Vandaag kregen we nog een college over refactoring, het opschonen van de code, comments schrijven, testen en eventueel nog nieuwe features toevoegen.
@@ -77,6 +81,5 @@ Na de presentatie heeft hij ons bedankt voor ons werk en hij gaf ons hoodies en 
 
 <img width="500" alt="Schermafbeelding 2023-06-23 om 10 30 21" src="https://github.com/zenitba/Fivespark/assets/112856019/0764abcd-56f6-42c2-8a66-6cac43c0a2c9">
 
-# W3 VRIJDAG 23 JUNI 2023✅
 
 
