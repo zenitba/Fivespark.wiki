@@ -27,10 +27,16 @@ In hun brandbook staan punten zoals de positionering van het logo, grafische ele
 
 **Desktop Service contracten:**
 
-<img width="976" alt="Schermafbeelding 2023-06-23 om 11 43 34" src="https://github.com/zenitba/Fivespark/assets/112856019/52a9fc42-785a-4405-9dd9-5138ef543be5">
+<img width="576" alt="Schermafbeelding 2023-06-23 om 11 43 34" src="https://github.com/zenitba/Fivespark/assets/112856019/52a9fc42-785a-4405-9dd9-5138ef543be5">
+
+## Breakdown schets📝
+
+<img width="426" alt="Schermafbeelding 2023-06-26 om 07 54 17" src="https://github.com/zenitba/Fivespark/assets/112856019/b1b15624-4a8a-4f8a-9608-7c3748bea7f5">
 
 ## Figma Schets📝
 
-<img width="201" alt="Schermafbeelding 2023-06-23 om 11 58 59" src="https://github.com/zenitba/Fivespark/assets/112856019/28e5d14e-8ddc-4814-9a7e-8c810460793d">
+<img width="513" alt="Schermafbeelding 2023-06-25 om 21 00 51" src="https://github.com/zenitba/Fivespark/assets/112856019/e09c114d-daad-43f0-aa22-e6f14cbe4cf4">
 
-<img width="553" alt="Schermafbeelding 2023-06-23 om 12 03 56" src="https://github.com/zenitba/Fivespark/assets/112856019/d7d2b901-e783-4aaf-ba98-2b64b7449b85">
+## Zero State📝
+
+<img width="431" alt="Schermafbeelding 2023-06-26 om 07 54 52" src="https://github.com/zenitba/Fivespark/assets/112856019/56504ae7-f14e-4445-a9b6-32cd1352690a">
