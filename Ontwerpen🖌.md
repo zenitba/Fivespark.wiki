@@ -40,3 +40,9 @@ In hun brandbook staan punten zoals de positionering van het logo, grafische ele
 ## Zero State📝
 
 <img width="431" alt="Schermafbeelding 2023-06-26 om 07 54 52" src="https://github.com/zenitba/Fivespark/assets/112856019/56504ae7-f14e-4445-a9b6-32cd1352690a">
+
+
+## Concept Roulette📝
+
+<img width="521" alt="Schermafbeelding 2023-06-26 om 08 10 28" src="https://github.com/zenitba/Fivespark/assets/112856019/415f4ca7-ade6-4dba-91a3-0a0268967edb">
+
