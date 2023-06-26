@@ -20,6 +20,8 @@ CSS-DAY
 # W2 MAANDAG 12 JUNI 2023✅
 
 Vandaag hadden we een workshop over creative working. We kregen de opdracht om eerst collages te maken en daaruit diverse schetsen te maken.
+[Lees meer](https://github.com/zenitba/Fivespark/wiki/Ontwerpen🖌#concept-roulette)
+
 # W2 WOENSDAG 14 JUNI 2023✅
 Vandaag hadden we een workshop over de zero state en hoe je dit kan toepassen in je werk.
 Visuele hiërarchie kan je op verschillende manieren toepassen:
